@@ -1,6 +1,6 @@
 # FreeBuff Skills
 
-16 Freebuff skills for Linux, desktop, gaming, UI and OS projects. They work for any project.
+17 Freebuff skills for Linux, desktop, gaming, UI and OS projects. They work for any project.
 
 ## Install
 1. Copy the skill folder you want into your project at `.agents/skills/<skill-name>/SKILL.md`.
@@ -10,6 +10,7 @@
 Each skill is a `SKILL.md` file with YAML frontmatter (`name` and `description`).
 
 ## Included skills
+- `use-50-agents`: split any task over 50 agents in waves of up to 20
 - `linux-os-development`: OS-wide architecture and planning
 - `bazzite-bluebuild`: image recipes, layers and ISO builds
 - `linux-system-programming`: services, helpers, systemd units

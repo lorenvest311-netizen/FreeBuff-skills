@@ -1,6 +1,6 @@
 # FreeBuff Skills
 
-17 Freebuff skills for Linux, desktop, gaming, UI and OS projects. They work for any project.
+26 Freebuff skills for Linux, desktop, gaming, UI, OS and Blender 3D projects. They work for any project.
 
 ## Install
 1. Copy the skill folder you want into your project at `.agents/skills/<skill-name>/SKILL.md`.
@@ -10,7 +10,11 @@
 Each skill is a `SKILL.md` file with YAML frontmatter (`name` and `description`).
 
 ## Included skills
+
+### Agents
 - `use-50-agents`: split any task over 50 agents in waves of up to 20
+
+### Linux and OS
 - `linux-os-development`: OS-wide architecture and planning
 - `bazzite-bluebuild`: image recipes, layers and ISO builds
 - `linux-system-programming`: services, helpers, systemd units
@@ -28,6 +32,18 @@ Each skill is a `SKILL.md` file with YAML frontmatter (`name` and `description`)
 - `linux-testing-and-debugging`: test plans, VM and browser checks
 - `os-release-engineering`: versioning, builds, signing and rollback
 
+### Blender 3D
+- `3d-art-director`: full product shots and small scenes from a brief
+- `3d-modeling`: shape, proportions, topology and procedural construction
+- `3d-materials`: surface look, textures, UVs and glass
+- `3d-lighting`: light setup, reflections and subject separation
+- `3d-composition`: camera, framing and staging
+- `3d-rendering`: render settings, color and final checks
+- `3d-review`: critique renders and guide fixes
+- `3d-export`: .blend handoff and glTF runtime assets
+- `blender-modeler`: measured build, check, render and critique loop with helper scripts (helper scripts live in https://github.com/calebrisc/blender-modeler)
+
 ## Notes
 - The skills tell the agent to check current upstream documentation, because Linux software and game compatibility change over time.
 - The skills do not grant Freebuff new tools or permissions.
+- `3d-art-director` helper scripts live in https://github.com/digitalkeed/blender-agent-skills .
